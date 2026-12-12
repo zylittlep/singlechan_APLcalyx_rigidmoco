@@ -1,0 +1,11 @@
+# raw data and large outputs: never commit
+data/
+*.tif
+*.tiff
+*.mmap
+*_metrics.npz
+rigid_moco/
+
+# Jupyter / Python clutter
+.ipynb_checkpoints/
+__pycache__/
